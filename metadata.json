@@ -1,0 +1,6 @@
+{
+  "name": "Panacea-OS",
+  "description": "Sovereign National Health Operating System and Decentralized Data Layer for resource-constrained environments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
